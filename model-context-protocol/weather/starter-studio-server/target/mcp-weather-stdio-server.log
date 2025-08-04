@@ -1,0 +1,32 @@
+2025-08-03T16:35:56.363-04:00  INFO 47904 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : Starting McpShoppingCartApplicationTests using Java 17.0.15 with PID 47904 (started by jotha in C:\Users\jotha\Desktop\mcp_shopping_cart)
+2025-08-03T16:35:56.364-04:00  INFO 47904 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-08-03T16:35:57.044-04:00  INFO 47904 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-03T16:35:57.045-04:00  INFO 47904 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 2
+2025-08-03T16:35:57.046-04:00  INFO 47904 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-03T16:35:57.046-04:00  INFO 47904 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-03T16:35:57.046-04:00  INFO 47904 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-03T16:35:57.166-04:00  INFO 47904 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : Started McpShoppingCartApplicationTests in 1.02 seconds (process running for 1.886)
+2025-08-03T16:36:55.038-04:00  INFO 27508 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : Starting McpShoppingCartApplicationTests using Java 17.0.15 with PID 27508 (started by jotha in C:\Users\jotha\Desktop\mcp_shopping_cart)
+2025-08-03T16:36:55.039-04:00  INFO 27508 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-08-03T16:36:55.650-04:00  INFO 27508 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-03T16:36:55.651-04:00  INFO 27508 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 2
+2025-08-03T16:36:55.651-04:00  INFO 27508 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-03T16:36:55.652-04:00  INFO 27508 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-03T16:36:55.652-04:00  INFO 27508 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-03T16:36:55.773-04:00  INFO 27508 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : Started McpShoppingCartApplicationTests in 0.944 seconds (process running for 1.808)
+2025-08-03T16:41:03.581-04:00  INFO 63464 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : Starting McpShoppingCartApplicationTests using Java 17.0.15 with PID 63464 (started by jotha in C:\Users\jotha\Desktop\mcp_shopping_cart)
+2025-08-03T16:41:03.581-04:00  INFO 63464 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-08-03T16:41:04.169-04:00  INFO 63464 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-03T16:41:04.171-04:00  INFO 63464 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 2
+2025-08-03T16:41:04.171-04:00  INFO 63464 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-03T16:41:04.172-04:00  INFO 63464 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-03T16:41:04.172-04:00  INFO 63464 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-03T16:41:04.282-04:00  INFO 63464 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : Started McpShoppingCartApplicationTests in 0.893 seconds (process running for 1.674)
+2025-08-03T16:47:53.116-04:00  INFO 24720 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : Starting McpShoppingCartApplicationTests using Java 17.0.15 with PID 24720 (started by jotha in C:\Users\jotha\Desktop\mcp_shopping_cart)
+2025-08-03T16:47:53.116-04:00  INFO 24720 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : No active profile set, falling back to 1 default profile: "default"
+2025-08-03T16:47:53.706-04:00  INFO 24720 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-08-03T16:47:53.708-04:00  INFO 24720 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 2
+2025-08-03T16:47:53.708-04:00  INFO 24720 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-08-03T16:47:53.709-04:00  INFO 24720 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-08-03T16:47:53.709-04:00  INFO 24720 --- [mcp_shopping_cart] [Test worker] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-08-03T16:47:53.823-04:00  INFO 24720 --- [mcp_shopping_cart] [Test worker] c.e.m.McpShoppingCartApplicationTests    : Started McpShoppingCartApplicationTests in 0.914 seconds (process running for 1.672)
